@@ -1,8 +1,6 @@
 # What leaves your machine
 
-Written for the **sign-in build**, which is the one distributed here. The CLI
-(`npx aidascore`) and the test build behave differently and are noted where they
-differ.
+Written for the **sign-in build**, which is the only build distributed here.
 
 ## The short version
 
@@ -35,8 +33,9 @@ findings and their costs, project names, evidence snippets, and any file paths
 those snippets mention. It is not a redacted summary — it is your report, minus
 session ids.
 
-If that is more than you want to share, use the CLI. `npx aidascore` has no
-account, no upload, and produces the same nine pages.
+If that is more than you want to share, do not install this build. A variant
+exists with sign-in compiled out — not merely switched off, so it has no code
+path that can upload anything — and it is not distributed here. Ask us for it.
 
 Writes only ever go to your own uid, and only for a signed-in, email-verified
 account. Reading another user's reports is not possible from the app.
@@ -62,19 +61,13 @@ installed and signed in to, at minimum authority, with no tools and read-only.
 - credentials, environment values, or tokens
 - transcript files of any kind
 
-The capsule is built field by field rather than filtered, so there is no code
-path that can send something the capsule builder did not construct.
-
-This list is printable rather than asserted:
-
-```bash
-npx aidascore egress          # the policy for every mode
-npx aidascore egress deep     # one mode
-```
+The capsule is built field by field rather than filtered down, so there is no
+code path that can send something the capsule builder did not construct. The
+mode you are in is shown in the app before you run and in the report header
+afterwards.
 
 ## What is never written
 
 The report suggests changes to `CLAUDE.md`, `.claude/settings.json` and
-`.gitignore`. They are a **preview**. Nothing is written to your repository
-unless you run the CLI with `--fix`, and the desktop app does not write them at
-all.
+`.gitignore`. They are a **preview**, and the app never writes them. Nothing is
+written to any repository you point it at.

@@ -30,8 +30,8 @@ Every published version stays available under
 newest one, so a link to it never goes stale.
 
 > **Apple Silicon only.** There is no Intel build. On an Intel Mac the installer
-> will mount and the app will not run. Use `npx aidascore` instead — the CLI
-> produces the same report and runs anywhere Node 20 does.
+> will mount and the app will not run. Watch
+> [Releases](../../releases) — an Intel build will appear here if one ships.
 
 Verify before you open it:
 
@@ -102,26 +102,16 @@ the same report you are looking at. Session identifiers are stripped first, and
 the upload is blocked outright if that strip does not verify. Everything else in
 the report goes up as you see it, **including project names, evidence snippets
 and the file paths those snippets mention.** If that is not right for your work,
-use the CLI (`npx aidascore`), which uploads nothing.
+do not install this build — ask us about the variant that has sign-in compiled
+out and cannot upload at all.
 
 **Never crosses to a model, in any mode** — file contents or code excerpts, file
 paths or directory names, prompt or message text, commit messages, diffs or
 author identities, credentials or environment values, and transcript files of
-any kind. That boundary is printable: run `aidascore egress` and it prints the
-policy rather than asserting it.
+any kind. The capsule is built field by field rather than filtered, so no code
+path can send something the capsule builder did not construct.
 
 Full detail: **[docs/what-leaves.md](docs/what-leaves.md)**.
-
----
-
-## Prefer the terminal?
-
-```bash
-npx aidascore --scope all --html report.html
-```
-
-Same thirty rules, same nine-page report, about a minute. Free to run, no
-account, nothing uploaded, no API key to supply.
 
 ---
 

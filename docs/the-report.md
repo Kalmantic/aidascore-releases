@@ -37,7 +37,8 @@ The findings, priced. Each one carries:
   guides, it does not grade.
 - **The price** — wall-clock minutes, derived from real event timestamps. No
   price, no finding.
-- **The rule** — `aidascore examples <rule-id>` replays every case behind it.
+- **The rule** — the id that produced it, so two runs can be compared line for
+  line.
 - **The trend** — first seen, last seen, direction. A stale habit gets demoted
   rather than sold to you.
 
@@ -80,7 +81,7 @@ not that there is nothing to find.
 
 What you handed over, and what you kept. The levers you can pull today — the
 specific config changes, each naming the rules it addresses — and one goal for
-the next thirty days with a re-measure date and the exact command to run.
+the next thirty days, with a date to come back and measure it again.
 
 ---
 
@@ -88,9 +89,6 @@ the next thirty days with a re-measure date and the exact command to run.
 
 Nothing is invented and nothing is estimated. Costs are wall-clock, derived from
 event timestamps in your own transcripts. Every finding names the rule that
-produced it, and every rule can be replayed:
-
-```bash
-npx aidascore rules                                  # the whole rule set
-npx aidascore examples practices/repeated-failure-loop   # every case behind one
-```
+produced it and carries its own examples, so you can see the cases behind a
+number rather than taking it on trust. Run the analysis again after a change and
+the same figures are re-measured the same way.
