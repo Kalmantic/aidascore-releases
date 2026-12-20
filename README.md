@@ -10,7 +10,7 @@ happened.
 
 This repository carries the signed macOS installer and nothing else. **No source
 code lives here.** The product page is
-[openfactoryai.com/tools/aidascore](https://openfactoryai.com/tools/aidascore/).
+[the aidascore-releases repository](https://github.com/Kalmantic/aidascore-releases).
 
 ---
 
@@ -132,7 +132,7 @@ that will not mount? Open an issue on this repository with the version, the
 output of the two verification commands above, and your macOS version.
 
 Questions about the product itself belong on
-[openfactoryai.com/tools/aidascore](https://openfactoryai.com/tools/aidascore/).
+[the aidascore-releases repository](https://github.com/Kalmantic/aidascore-releases).
 
 ---
 
@@ -140,3 +140,7 @@ AIDA Score is by [kalmantic.com](https://kalmantic.com). The installers here are
 covered by the [licence](LICENSE): you may install and run them for your own
 internal use. Redistribution, repackaging and reverse engineering are not
 permitted.
+
+---
+
+Built by [Kalmantic](https://www.kalmantic.com): Kalmantic is an applied AI lab that studies the work AI can do, builds tools that do it reliably, and publishes open research; teams use our tools or engage us to solve their applied AI problems.
